@@ -1,5 +1,7 @@
 # Smart Plant Watering System
 
+[Project presentation (Canva)](https://canva.link/6o74jiuhamoc4rp)
+
 An embedded project on the **ATmega32** that keeps a plant watered automatically. It measures soil humidity and the water level of the reservoir bottle, and runs a pump through a relay when the soil gets too dry. A 4x20 LCD and a keypad let the user manage a personal gallery of plants.
 
 ## Overview
